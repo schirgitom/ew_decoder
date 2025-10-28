@@ -7,17 +7,17 @@ EXPOSE 8081
 FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
-COPY ["DecoderAPI/DecoderAPI.csproj", "DecoderAPI/"]
-RUN dotnet restore "DecoderAPI/DecoderAPI.csproj"
+COPY ["DecoderAPI/EWDecoderAPI.csproj", "DecoderAPI/"]
+RUN dotnet restore "DecoderAPI/EWDecoderAPI.csproj"
 COPY . .
 WORKDIR "/src/DecoderAPI"
-RUN dotnet build "DecoderAPI.csproj" -c $BUILD_CONFIGURATION -o /app/build
+RUN dotnet build "EWDecoderAPI.csproj" -c $BUILD_CONFIGURATION -o /app/build
 
 FROM build AS publish
 ARG BUILD_CONFIGURATION=Release
-RUN dotnet publish "DecoderAPI.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
+RUN dotnet publish "EWDecoderAPI.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
 
 FROM base AS final
 WORKDIR /app
 COPY --from=publish /app/publish .
-ENTRYPOINT ["dotnet", "DecoderAPI.dll"]
+ENTRYPOINT ["dotnet", "EWDecoderAPI.dll"]
