@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAxZKCXcxQT0WfsMcOKcPdwwAAAAACAAAAAAAQZgAAAAEAACAAAABalcqhATwrnv/dR2Ss+gI7GqjC3/D3lm4xlUAX/2nc9AAAAAAOgAAAAAIAACAAAACvUp8NLqNerYyN7yVvg7O8htwoFbN/e+hdEGI340AwHSAAAABwaS7KgcNHkMD9+THLN2/wybiwuyk7bGX+a7D0n2gNqEAAAAC7ab1ViLaQQkKt0R3AijmcpC0YNC/ZG7MKRx21SQTbRLlAFtGfJQvF+rJf4FKs21xH26MfoRAYIZ2dEIqUvRQG</EncryptedPassword>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>True|2025-09-22T14:33:05.1394965Z||;True|2025-09-21T10:52:10.9214506+02:00||;True|2025-09-21T10:29:36.8171874+02:00||;True|2025-09-21T10:21:40.8386666+02:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+</Project>
